@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "Chocolate Truffles",
+    "category": "chocolates",
+    "price": 12.99,
+    "cost": 6.5,
+    "description": "Rich dark chocolate truffles with cocoa powder",
+    "image": "/images/chocolate-truffles.jpg",
+    "ingredients": [
+      "Dark chocolate",
+      "Cream",
+      "Cocoa powder",
+      "Vanilla"
+    ],
+    "allergens": [
+      "Dairy",
+      "May contain nuts"
+    ],
+    "nutritionalInfo": {
+      "calories": 150,
+      "fat": 12,
+      "sugar": 8,
+      "protein": 2
+    },
+    "createdAt": "2025-12-13T13:28:47.717Z",
+    "updatedAt": "2025-12-13T13:28:47.717Z"
+  },
+  {
+    "id": "2",
+    "name": "Gummy Bears",
+    "category": "gummies",
+    "price": 4.99,
+    "cost": 2.25,
+    "description": "Colorful fruit-flavored gummy bears",
+    "image": "/images/gummy-bears.jpg",
+    "ingredients": [
+      "Glucose syrup",
+      "Sugar",
+      "Gelatin",
+      "Fruit flavoring"
+    ],
+    "allergens": [
+      "Gelatin"
+    ],
+    "nutritionalInfo": {
+      "calories": 120,
+      "fat": 0,
+      "sugar": 22,
+      "protein": 3
+    },
+    "createdAt": "2025-12-13T13:28:47.717Z",
+    "updatedAt": "2025-12-13T13:28:47.717Z"
+  },
+  {
+    "name": "toffee ",
+    "category": "chocolates",
+    "price": 175,
+    "cost": 100,
+    "description": "",
+    "image": "/images/placeholder.jpg",
+    "ingredients": [],
+    "allergens": [],
+    "nutritionalInfo": {
+      "calories": 0,
+      "fat": 0,
+      "sugar": 0,
+      "protein": 0
+    },
+    "id": "1765645105518",
+    "createdAt": "2025-12-13T16:58:25.519Z",
+    "updatedAt": "2025-12-13T16:58:25.519Z"
+  }
+]

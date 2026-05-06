@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Jayesh Jagdambaprasad Pandey",
+    "email": "jayeshpandey754@gmail.com",
+    "phone": "9930536616",
+    "address": {
+      "street": "206 dahlia building jay mata di complex",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "zipCode": "421302",
+      "country": ""
+    },
+    "preferences": {
+      "favoriteCategories": [
+        "chocolates",
+        "gummies"
+      ],
+      "allergyInfo": [],
+      "communicationPrefs": "email"
+    },
+    "notes": "",
+    "loyaltyPoints": 0,
+    "status": "active",
+    "id": "1765645395315",
+    "createdAt": "2025-12-13T17:03:15.315Z",
+    "updatedAt": "2025-12-13T17:03:15.315Z"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "dailySales": [
+    {
+      "date": "2025-12-13",
+      "revenue": 959.03,
+      "orders": 1
+    }
+  ],
+  "topProducts": [
+    {
+      "productId": "1765645105518",
+      "quantity": 5,
+      "revenue": 875
+    },
+    {
+      "productId": "1",
+      "quantity": 1,
+      "revenue": 12.99
+    }
+  ],
+  "customerMetrics": {},
+  "inventoryAlerts": []
+}

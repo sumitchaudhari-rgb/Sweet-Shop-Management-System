@@ -1,0 +1,22 @@
+[
+  {
+    "productId": "1",
+    "quantity": 50,
+    "minStock": 10,
+    "maxStock": 100,
+    "lastUpdated": "2025-12-13T14:02:55.829Z"
+  },
+  {
+    "productId": "2",
+    "quantity": 75,
+    "minStock": 20,
+    "maxStock": 150
+  },
+  {
+    "productId": "1765645105518",
+    "quantity": 96,
+    "minStock": 10,
+    "maxStock": 100,
+    "lastUpdated": "2025-12-13T17:04:35.518Z"
+  }
+]
